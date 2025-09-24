@@ -1,0 +1,24 @@
+Machine learning (ML) is a branch of artificial intelligence (AI) that allows computers to learn from data, identify patterns, and make decisions with minimal human intervention. Unlike traditional programming, which uses explicit, hard-coded instructions, ML relies on algorithms that train models to recognize relationships in large datasets and apply those learnings to new information. 
+Machine Learning Tutorial - GeeksforGeeks
+Machine Learning Tutorial - All the Essential Concepts in ...
+What is Machine Learning? The Ultimate Beginner's Guide
+What is Machine Learning? Definition, Types, Applications
+What is Machine Learning? - GeeksforGeeks
+The machine learning process
+The typical ML process involves a series of key steps: 
+Data collection: Gathering and acquiring relevant data from various sources.
+Data preprocessing: Cleaning and transforming the raw data into a usable format by handling missing values and inconsistencies.
+Model training: Feeding the processed data to an algorithm to create a model that can recognize patterns and make predictions.
+Evaluation: Testing the model on a separate dataset to assess its performance and accuracy.
+Hyperparameter tuning: Optimizing the model by adjusting its parameters to improve its efficiency.
+Prediction and deployment: Using the trained and optimized model to make predictions on new data and integrating it into real-world applications. 
+Types of machine learning
+Supervised learning
+In supervised learning, the model is trained on "labeled" data, meaning each data point has a known output. The model learns the relationship between the input and output to predict outcomes for new data. 
+Classification: Predicts discrete, categorical labels, such as categorizing emails as "spam" or "not spam".
+Regression: Predicts continuous numerical values, like forecasting house prices based on size and location. 
+Unsupervised learning
+This type of ML uses algorithms to analyze and cluster unlabeled datasets. Instead of having a known output, the model explores the data to find hidden patterns and relationships on its own. 
+Clustering: Groups similar data points together. For example, grouping customers by similar purchasing behavior for targeted marketing.
+Dimensionality reduction: Reduces the number of features in a dataset while retaining crucial information, making complex data easier to manage and visualize. 
+Reinforcement learning

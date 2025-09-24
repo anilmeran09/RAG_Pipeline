@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+ipykernel
+jupyter
+sentence-transformers
+faiss-cpu
+chromadb
+onnxruntime==1.20.0
+grpcio==1.62.2
+pillow
+scikit-learn==1.7.2
